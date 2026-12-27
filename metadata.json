@@ -1,0 +1,6 @@
+{
+  "name": "LoanWise AI",
+  "description": "Educational fintech application for loan risk analysis using real on-device Logistic Regression and Decision Tree models on synthetic demonstration data, with SQLite persistence and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
